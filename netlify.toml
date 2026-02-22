@@ -1,0 +1,22 @@
+[build]
+  publish = "/"
+
+# Redirect /thanks to /thanks/ (trailing slash consistency)
+[[redirects]]
+  from = "/thanks"
+  to = "/thanks/"
+  status = 301
+
+# Custom 404
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Cache static assets aggressively
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

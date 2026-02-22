@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Livingston Building Solutions – Get a Free Estimate</title>
+  <meta name="description" content="Contact Livingston Building Solutions for a free project estimate. Call (517) 514-0000 or submit a request online. Serving Washtenaw, Lenawee, Jackson, and Monroe counties.">
+  <meta property="og:title" content="Contact | Livingston Building Solutions">
+  <meta property="og:description" content="Get a free estimate from Livingston Building Solutions. Call (517) 514-0000 or submit your project details online.">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/logo.png" alt="Livingston Building Solutions" onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+        <div class="logo-text" style="display:none;">Livingston<br><span>Building Solutions</span></div>
+      </a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <a href="tel:5175140000" class="btn btn-phone">&#9742; (517) 514-0000</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>Tell us about your project. We respond to every inquiry.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div>
+          <h2>Get in Touch</h2>
+          <p style="color:var(--gray-600);margin-bottom:2rem;">Call us directly or fill out the form with your project details. We'll follow up to discuss scope, timeline, and next steps.</p>
+
+          <div class="contact-info-card">
+            <div class="info-icon">&#9742;</div>
+            <div>
+              <h4>Phone</h4>
+              <p><a href="tel:5175140000">(517) 514-0000</a></p>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="info-icon">&#9993;</div>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:info@livingstonbuildingsolutions.com">info@livingstonbuildingsolutions.com</a></p>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="info-icon">&#128205;</div>
+            <div>
+              <h4>Service Area</h4>
+              <p>Washtenaw, Lenawee, Jackson &amp; Monroe Counties</p>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="info-icon">&#128337;</div>
+            <div>
+              <h4>Availability</h4>
+              <p>Monday – Friday, 7:00 AM – 5:00 PM<br>Saturday by appointment</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h3>Request an Estimate</h3>
+          <p class="card-sub" style="color:var(--gray-600);font-size:.85rem;margin-bottom:1.25rem;">All fields help us prepare an accurate response.</p>
+          <form name="estimate-contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks/">
+            <input type="hidden" name="form-name" value="estimate-contact">
+            <p class="sr-only"><label>Don't fill this out: <input name="bot-field"></label></p>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" name="name" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-phone">Phone</label>
+                <input type="tel" id="contact-phone" name="phone" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-address">Project Address</label>
+              <input type="text" id="contact-address" name="address" placeholder="City or full address">
+            </div>
+            <div class="form-group">
+              <label for="contact-service">Service Needed</label>
+              <select id="contact-service" name="service">
+                <option value="">Select a service</option>
+                <option>Garage</option>
+                <option>Addition</option>
+                <option>Residential Renovation</option>
+                <option>Deck</option>
+                <option>Roofing</option>
+                <option>Siding</option>
+                <option>Windows</option>
+                <option>Commercial Buildout</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Project Details</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Describe your project: what you need, approximate size, any deadlines, etc."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary form-submit">Send Request</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <div class="logo">
+            <img src="assets/logo.png" alt="Livingston Building Solutions" onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+            <div class="logo-text" style="display:none;">Livingston<br><span>Building Solutions</span></div>
+          </div>
+          <p>General Contractor<br>Southeast Michigan</p>
+          <a href="tel:5175140000" class="footer-phone">(517) 514-0000</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Garages</a></li>
+            <li><a href="services.html">Additions</a></li>
+            <li><a href="services.html">Renovations</a></li>
+            <li><a href="services.html">Decks</a></li>
+            <li><a href="services.html">Roofing</a></li>
+            <li><a href="services.html">Siding &amp; Windows</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Service Area</h4>
+          <ul>
+            <li>Washtenaw County</li>
+            <li>Lenawee County</li>
+            <li>Jackson County</li>
+            <li>Monroe County</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2025 Livingston Building Solutions. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+[
+  { "id": 1,  "title": "Detached 2-Car Garage",       "category": "garage",     "image": "garage-01.jpg",     "caption": "24x24 detached garage — Saline" },
+  { "id": 2,  "title": "Attached Garage Build",        "category": "garage",     "image": "garage-02.jpg",     "caption": "Attached heated garage — Tecumseh" },
+  { "id": 3,  "title": "Master Suite Addition",        "category": "addition",   "image": "addition-01.jpg",   "caption": "Master bedroom and bath addition — Ann Arbor" },
+  { "id": 4,  "title": "Sunroom Addition",             "category": "addition",   "image": "addition-02.jpg",   "caption": "Three-season sunroom — Dexter" },
+  { "id": 5,  "title": "Composite Deck Build",         "category": "deck",       "image": "deck-01.jpg",       "caption": "Trex composite deck with railing — Ypsilanti" },
+  { "id": 6,  "title": "Cedar Deck & Pergola",         "category": "deck",       "image": "deck-02.jpg",       "caption": "Cedar deck with integrated pergola — Saline" },
+  { "id": 7,  "title": "Full Roof Replacement",        "category": "roof",       "image": "roof-01.jpg",       "caption": "Architectural shingle reroof — Adrian" },
+  { "id": 8,  "title": "Standing Seam Metal Roof",     "category": "roof",       "image": "roof-02.jpg",       "caption": "Standing seam metal on detached garage — Grass Lake" },
+  { "id": 9,  "title": "Vinyl Siding Replacement",     "category": "siding",     "image": "siding-01.jpg",     "caption": "Full siding, soffit, and fascia — Blissfield" },
+  { "id": 10, "title": "Window Replacement Package",   "category": "window",     "image": "window-01.jpg",     "caption": "15-window replacement — Milan" },
+  { "id": 11, "title": "Retail Tenant Buildout",       "category": "commercial", "image": "commercial-01.jpg", "caption": "Retail space buildout — downtown Adrian" },
+  { "id": 12, "title": "Office Renovation",            "category": "commercial", "image": "commercial-02.jpg", "caption": "Office suite renovation — Ann Arbor" }
+]
